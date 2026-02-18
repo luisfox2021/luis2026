@@ -1,2 +1,2 @@
 # luis2026
-Desarrollador web Frontend y backend Deocente de Especialización en programación
+Desarrollador web Frontend y backend Docente de Especialización en programación
